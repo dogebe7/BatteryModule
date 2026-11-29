@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=NetC8_1 Pin=C8-1
+Removed Pin From Net: NetName=GND Pin=C8-2
+Change Component Footprint: Designator=C8 Old Footprint=FP-GRM21B-0_1-IPC_A New Footprint=1210
+Change Component Comment : Designator=C8 Old Comment=10uF New Comment=10uF 50V
+Change Managed Component Library Link : Designator=C8 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=6D6DAE74-E4D0-4735-8565-D8D4ECBCDA86 New ItemGUID= Old RevisionGUID=701336D0-C9A2-4D87-A795-1E31B87728CE New RevisionGUID=
+Change component parameters: Designator = "C8" ("C8"); Footprint = "FP-GRM21B-0_1-IPC_A"; UniqueID = "\YJILWJSH" ("\YJILWJSH")
+Added Pin To Net: NetName=GND Pin=C8-1
+Added Pin To Net: NetName=NetC8_1 Pin=C8-2
+Change Net Name : Old Net Name=NetC8_1 New Net Name=NetC8_2

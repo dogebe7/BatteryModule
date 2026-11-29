@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=NetC8_1 Pin=C8-1
+Removed Pin From Net: NetName=GND Pin=C8-2
+Change Net Name : Old Net Name=NetC8_1 New Net Name=NetJ6_2
+Added Member To Class: ClassName=Battery_Module Member=Component C10 GGM32EC71H106KA03K
